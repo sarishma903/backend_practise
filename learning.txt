@@ -1,0 +1,6 @@
+MERN 
+
+M = stands for mongoDB (no SQL Databse --data always store in key value pair  )
+E = stands for Express(server)
+R = stands for React (Frontend --always  client side)
+N = NodeJs (Backend Framework --JS language)
